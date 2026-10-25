@@ -5,7 +5,7 @@
   "keywords": ["pebble-app"],
   "private": true,
   "dependencies": {
-    "@moddable/pebbleproxy": "^0.1.0"
+    "@moddable/pebbleproxy": "^0.2.2"
   },
   "pebble": {
     "displayName": "JS - WebSocket",
