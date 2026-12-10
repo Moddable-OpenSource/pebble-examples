@@ -15,7 +15,7 @@ const path = "example.json";
 device.files.delete(path);
 
 let data = ArrayBuffer.fromString(JSON.stringify(jsonData));
-let save = device.files.openFile({path, mode: "r+", size: data.byteLength});
+let save = device.files.openFile({path, mode: "w+", size: data.byteLength});
 save.write(data, 0);
 save.close();
 

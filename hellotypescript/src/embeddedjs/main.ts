@@ -1,6 +1,6 @@
 import Button from "pebble/button";
 
-type ButtonType = "select" | "up" | "down";
+type ButtonType = "back" | "up" | "down" | "select";
 
 class PebbleApp {
 	private buttonPresses: number = 0;
@@ -30,7 +30,7 @@ class PebbleApp {
 	}
 
 	private updateStatus(): void {
-		const uptime: number = Math.floor((Date.now() - this.startTime) / 1000);
+		const uptime: number = Math.idiv(Date.now() - this.startTime, 1000);
 		console.log(`Uptime: ${uptime}s | Presses: ${this.buttonPresses} | Last: ${this.lastPress} | Connected: ${JSON.stringify(watch.connected)}`);
 	}
 }

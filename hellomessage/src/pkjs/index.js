@@ -15,6 +15,14 @@ Pebble.addEventListener('ready', function (e) {
   send();
 });
 Pebble.addEventListener('appmessage', function (e) {
+	if (e.payload[15025 /* READY_MESSAGE */]) {
+		console.log("appmessage ready received");
+		Pebble.sendAppMessage({
+			[15025 /* READY_MESSAGE */]: 0		// no PROXY_VERSION
+		});
+		return;
+	}
+
 	console.log("appmessage received");
 
 	counter = e.payload.COUNTER;

@@ -4,16 +4,16 @@ console.log("Hello, Watchface.");
 
 let render = new Poco(screen);
 
-const font = new render.Font("Bitham-Black", 30);
-const black = render.makeColor(0, 0, 0);
-const white = render.makeColor(255, 255, 255);
+let font = new render.Font("Bitham-Black", 30);
+let black = render.makeColor(0, 0, 0);
+let white = render.makeColor(255, 255, 255);
 
 function draw() {
 	render.begin();
 	render.fillRectangle(white, 0, 0, render.width, render.height);
 	
-	const msg = (new Date).toTimeString().slice(0, 8);
-	const width = render.getTextWidth(msg, font);
+	let msg = (new Date).toTimeString().slice(0, 8);
+	let width = render.getTextWidth(msg, font);
 
 	render.drawText(msg, font, black,
 		(render.unobstructed.width - width) / 2, (render.unobstructed.height - font.height) / 2);

@@ -60,12 +60,11 @@ class StarBehavior extends Behavior {
 	}
 	onTimeChanged(star) {
 		const data = this.data;
-		let sx = data.x / 500;
-		let sy = data.y / 500;
+		const halfG = 9.80665 / 2;		// samples are meters per second squared
+		let sx = data.x / halfG;
+		let sy = data.y / halfG;
 		let delta = data.delta;
 		let { x, y, width, height, vx, vy } = this;
-		sx = 0 - sx;
-		sy = 0 - sy;
 		
 		let ax = Math.abs(sx);
 		if (ax > 1) {
