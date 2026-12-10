@@ -1,0 +1,42 @@
+{
+	"name": "whatsplaying",
+	"author": "moddable.tech",
+	"version": "1.0.0",
+	"keywords": [
+		"pebble-app"
+	],
+	"private": true,
+	"dependencies": {
+		"@moddable/pebbleproxy": "^0.2.2"
+	},
+	"pebble": {
+		"displayName": "JS - What's Playing",
+		"uuid": "611b638e-004c-46f2-b7ac-5ad1e8211c8b",
+		"projectType": "moddable",
+		"sdkVersion": "3",
+		"manifestVersion": 2,
+		"enableMultiJS": true,
+		"targetPlatforms": [
+			"emery",
+			"gabbro"
+		],
+		"watchapp": {
+			"watchface": false
+		},
+		"usesPermissions": [
+			"WatchMicrophone",
+			{
+				"name": "Internet",
+				"parameters": {
+					"domains": [
+						"sirensong.cluster.repebble.com"
+					]
+				}
+			}
+		],
+		"messageKeys": {},
+		"resources": {
+			"media": []
+		}
+	}
+}

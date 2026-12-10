@@ -1,0 +1,19 @@
+{
+	"include": [
+		"$(MODDABLE)/examples/manifest_mod.json",
+		"$(MODDABLE)/examples/manifest_typings.json"
+	],
+	"defines": {
+		"audioOut": {
+			"sampleRate": 8000,
+			"bitsPerSample": 8,
+			"numChannels": 1
+		}
+	},
+	"modules": {
+		"*": "./main"
+	},
+	"resources": {
+		"*": "./one"
+	}
+}
