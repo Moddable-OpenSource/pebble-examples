@@ -9,7 +9,7 @@
 	"dependencies": {},
 	"pebble": {
 		"displayName": "yoyogi",
-		"uuid": "12471cb1-caf2-4925-a63c-f27e9eb9cf6D",
+		"uuid": "5a2b3b87-550b-40a7-9f67-66aefc75715b",
 		"projectType": "moddable",
 		"sdkVersion": "3",
 		"enableMultiJS": true,

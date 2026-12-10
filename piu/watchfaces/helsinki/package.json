@@ -9,7 +9,7 @@
 	"dependencies": {},
 	"pebble": {
 		"displayName": "helsinki",
-		"uuid": "12471cb1-caf2-4925-a63c-f27e9eb9cf6D",
+		"uuid": "24a8b9d7-8c72-4824-9cc0-c4bde5a62946",
 		"projectType": "moddable",
 		"sdkVersion": "3",
 		"enableMultiJS": true,

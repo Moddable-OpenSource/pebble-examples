@@ -7,7 +7,7 @@
   "dependencies": {},
   "pebble": {
     "displayName": "JS - Files",
-    "uuid": "12471cb1-caf2-4925-a63c-f27e9eb9cf4f",
+    "uuid": "976051fc-f892-4ec5-bfff-0f22c8effc38",
     "projectType": "moddable",
     "sdkVersion": "3",
     "enableMultiJS": true,

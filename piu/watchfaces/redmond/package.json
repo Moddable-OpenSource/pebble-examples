@@ -9,7 +9,7 @@
 	"dependencies": {},
 	"pebble": {
 		"displayName": "redmond",
-		"uuid": "12471cb1-caf2-4925-a63c-f27e9eb9cf6D",
+		"uuid": "c1879ea7-8bf7-4f62-8e6c-54e6be7e26a7",
 		"projectType": "moddable",
 		"sdkVersion": "3",
 		"enableMultiJS": true,

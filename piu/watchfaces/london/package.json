@@ -9,7 +9,7 @@
 	"dependencies": {},
 	"pebble": {
 		"displayName": "london",
-		"uuid": "12471cb1-caf2-4925-a63c-f27e9eb9cf6D",
+		"uuid": "5dfe5587-7ae4-4285-a339-231489ba523c",
 		"projectType": "moddable",
 		"sdkVersion": "3",
 		"enableMultiJS": true,

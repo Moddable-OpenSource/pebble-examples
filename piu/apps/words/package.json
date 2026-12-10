@@ -11,7 +11,7 @@
 	},
 	"pebble": {
 		"displayName": "words",
-		"uuid": "12471cb1-caf2-4925-a63c-f27e9eb9cf6D",
+		"uuid": "7f4ad598-28d5-4bec-b725-02e98176be15",
 		"projectType": "moddable",
 		"sdkVersion": "3",
 		"enableMultiJS": true,

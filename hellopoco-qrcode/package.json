@@ -7,7 +7,7 @@
   "dependencies": {},
   "pebble": {
     "displayName": "JS - Poco QRCode",
-    "uuid": "12471cb1-caf2-4925-a63c-f27e9eb9cf72",
+    "uuid": "bbd905c5-0547-466e-bc40-9ec1c4d3b03d",
     "projectType": "moddable",
     "sdkVersion": "3",
     "enableMultiJS": true,

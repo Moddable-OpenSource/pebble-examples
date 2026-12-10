@@ -11,7 +11,7 @@
 	},
 	"pebble": {
 		"displayName": "gravity",
-		"uuid": "12471cb1-caf2-4925-a63c-f27e9eb9cf6D",
+		"uuid": "da49d09d-b082-4454-8569-6a9c8386c20e",
 		"projectType": "moddable",
 		"sdkVersion": "3",
 		"enableMultiJS": true,

@@ -9,7 +9,7 @@
 	"dependencies": {},
 	"pebble": {
 		"displayName": "tic-tac-toe",
-		"uuid": "12471cb1-caf2-4925-a63c-f27e9eb9cf6D",
+		"uuid": "9ab138e2-319c-4684-89d0-6443702c57ac",
 		"projectType": "moddable",
 		"sdkVersion": "3",
 		"enableMultiJS": true,

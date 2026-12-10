@@ -11,7 +11,7 @@
 	},
 	"pebble": {
 		"displayName": "pdc-sequence",
-		"uuid": "12471cb1-caf2-4925-a63c-f27e9eb9cf6D",
+		"uuid": "5c85fb82-1b24-4214-ba56-eb5e668f5061",
 		"projectType": "moddable",
 		"sdkVersion": "3",
 		"enableMultiJS": true,
